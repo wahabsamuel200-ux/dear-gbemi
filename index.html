@@ -1,0 +1,539 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#16060e">
+  <meta name="description" content="A little birthday world created especially for Gbemisola.">
+  <title>Dear Gbemi | A Little World For You</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ATMOSPHERE -->
+  <div class="background-layer"></div>
+  <div class="background-overlay"></div>
+  <div class="ambient-glow"></div>
+  <div id="particles"></div>
+  <div id="petals"></div>
+
+  <!-- MUSIC -->
+  <audio id="backgroundMusic" src="music.mp3" loop preload="auto"></audio>
+
+  <button id="musicButton" class="music-button" aria-label="Toggle music">
+    <span>♫</span>
+  </button>
+
+  <main id="experience">
+
+    <!-- SCENE 1: OPENING -->
+    <section id="opening" class="screen active">
+
+      <div class="opening-ornament ornament-left">✧</div>
+      <div class="opening-ornament ornament-right">✧</div>
+
+      <div class="intro-content">
+
+        <div class="opening-topline">
+          <span></span>
+          A SPECIAL DAY · A SPECIAL SOUL
+          <span></span>
+        </div>
+
+        <div class="countdown-wrapper">
+          <div id="countdown" class="countdown">1</div>
+        </div>
+
+        <div class="birthday-title">
+          <p class="title-prelude">THE WORLD CELEBRATES</p>
+          <h1 id="happy">HAPPY</h1>
+          <h1 id="birthday">BIRTHDAY</h1>
+
+          <div class="name-reveal">
+            <span id="gbemi" class="name-title">
+              GBEM<span class="heart-i">ı
+                <span class="heart-dot">♥</span>
+              </span>SOLA
+            </span>
+            <div class="name-underline"></div>
+          </div>
+        </div>
+
+        <div class="hero-heart">
+          <div class="hero-heart-ring"></div>
+          <div class="hero-heart-inner">♥</div>
+          <div class="heart-sparkle sparkle-one">✧</div>
+          <div class="heart-sparkle sparkle-two">✦</div>
+          <div class="heart-sparkle sparkle-three">✧</div>
+        </div>
+
+        <p class="intro-message">
+          A little world, a little magic,
+          and a whole lot of thought...
+          created just for you.
+        </p>
+
+        <button id="enterButton" class="gold-button" disabled>
+          <span>ENTER YOUR WORLD</span>
+          <span class="button-arrow">→</span>
+        </button>
+
+        <p class="opening-footer">
+          MADE WITH A LITTLE EXTRA AFFECTION
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- SCENE 2: WELCOME -->
+    <section id="welcome" class="screen scene-welcome">
+
+      <div class="scene-decoration scene-decoration-one">❀</div>
+      <div class="scene-decoration scene-decoration-two">✧</div>
+
+      <div class="scene-content">
+
+        <p class="scene-eyebrow">CHAPTER ONE · A LITTLE SURPRISE</p>
+
+        <div class="scene-divider">
+          <span></span>
+          <span class="divider-heart">♥</span>
+          <span></span>
+        </div>
+
+        <h2>Hello, <em>Beautiful.</em></h2>
+
+        <p class="scene-copy">
+          I could have just sent a birthday text,
+          but where's the fun in that?
+        </p>
+
+        <p class="scene-copy">
+          I wanted to do something a little different
+          for someone worth the extra effort.
+        </p>
+
+        <div class="welcome-quote">
+          "Some people deserve more than an ordinary message."
+        </div>
+
+        <button id="birthdayButton" class="gold-button">
+          LET THE CELEBRATION BEGIN <span>→</span>
+        </button>
+
+      </div>
+    </section>
+
+
+    <!-- SCENE 3: CELEBRATION -->
+    <section id="celebration" class="screen scene-celebration">
+
+      <div class="scene-content">
+
+        <p class="scene-eyebrow">CHAPTER TWO · TODAY IS YOURS</p>
+
+        <div class="celebration-emblem">✦</div>
+
+        <h2>Happy Birthday,<br><em>Gbemi.</em></h2>
+
+        <p class="scene-copy">
+          May this new chapter bring you happiness,
+          peace, growth and beautiful opportunities.
+        </p>
+
+        <p class="scene-copy">
+          You deserve beautiful things.
+          And no, I'm not just saying that because
+          it's your birthday.
+        </p>
+
+        <div class="birthday-wish">
+          <span>✧</span>
+          MAY THIS YEAR BE KIND TO YOU
+          <span>✧</span>
+        </div>
+
+        <div class="secret-world">
+
+          <p class="scene-eyebrow">A LITTLE ADVENTURE</p>
+          <h3>Five little secrets.</h3>
+
+          <p class="secret-description">
+            Hidden around this little world are
+            five things waiting to be discovered.
+          </p>
+
+          <div class="secret-counter">
+            <span id="secretCount">0</span>
+            <span class="counter-divider">/</span>
+            <span>5</span>
+            <small>DISCOVERED</small>
+          </div>
+
+          <div class="secret-grid">
+
+            <button class="secret-item" data-secret="0">
+              <span class="secret-icon">♡</span>
+              <small>The little heart</small>
+            </button>
+
+            <button class="secret-item" data-secret="1">
+              <span class="secret-icon">✧</span>
+              <small>The golden wish</small>
+            </button>
+
+            <button class="secret-item" data-secret="2">
+              <span class="secret-icon">❀</span>
+              <small>The special rose</small>
+            </button>
+
+            <button class="secret-item" data-secret="3">
+              <span class="secret-icon">♛</span>
+              <small>The hidden treasure</small>
+            </button>
+
+            <button class="secret-item" data-secret="4">
+              <span class="secret-icon">♥</span>
+              <small>The final secret</small>
+            </button>
+
+          </div>
+
+          <div id="secretMessage" class="secret-message hidden">
+            <button id="closeSecret" class="close-secret">×</button>
+            <div class="secret-message-decoration">♥</div>
+            <p id="secretMessageText"></p>
+          </div>
+
+        </div>
+
+        <button id="memoriesButton" class="gold-button">
+          DISCOVER YOUR MEMORIES →
+        </button>
+
+      </div>
+    </section>
+
+
+    <!-- SCENE 4: PHOTO EXPERIENCE -->
+    <section id="memories" class="screen scene-memories">
+
+      <div class="scene-content">
+
+        <p class="scene-eyebrow">CHAPTER THREE · A COLLECTION OF MOMENTS</p>
+
+        <h2>A little gallery<br>of <em>you.</em></h2>
+
+        <p class="scene-copy">
+          Some pictures deserve more than just
+          a place in a phone gallery.
+        </p>
+
+        <!-- 3D PHOTO CAROUSEL -->
+
+        <div class="gallery-heading">
+          <span>01</span>
+          <h3>A HEART FULL OF MEMORIES</h3>
+        </div>
+
+        <div class="memory-carousel" id="memoryCarousel">
+
+          <button class="carousel-arrow carousel-previous"
+            id="carouselPrevious" aria-label="Previous photo">
+            ‹
+          </button>
+
+          <div class="carousel-stage" id="carouselStage">
+
+            <div class="carousel-card" data-photo="0">
+              <div class="carousel-photo">
+                <img src="photos/gbemi-01.jpg" alt="Gbemi memory 1">
+              </div>
+              <div class="carousel-caption">
+                <span>01</span>
+                <p>A beautiful moment</p>
+              </div>
+            </div>
+
+            <div class="carousel-card" data-photo="1">
+              <div class="carousel-photo">
+                <img src="photos/gbemi-02.jpg" alt="Gbemi memory 2">
+              </div>
+              <div class="carousel-caption">
+                <span>02</span>
+                <p>A smile worth keeping</p>
+              </div>
+            </div>
+
+            <div class="carousel-card" data-photo="2">
+              <div class="carousel-photo">
+                <img src="photos/gbemi-03.jpg" alt="Gbemi memory 3">
+              </div>
+              <div class="carousel-caption">
+                <span>03</span>
+                <p>Simply wonderful</p>
+              </div>
+            </div>
+
+            <div class="carousel-card" data-photo="3">
+              <div class="carousel-photo">
+                <img src="photos/gbemi-04.jpg" alt="Gbemi memory 4">
+              </div>
+              <div class="carousel-caption">
+                <span>04</span>
+                <p>A lovely memory</p>
+              </div>
+            </div>
+
+            <div class="carousel-card" data-photo="4">
+              <div class="carousel-photo">
+                <img src="photos/gbemi-05.jpg" alt="Gbemi memory 5">
+              </div>
+              <div class="carousel-caption">
+                <span>05</span>
+                <p>One to remember</p>
+              </div>
+            </div>
+
+            <div class="carousel-card" data-photo="5">
+              <div class="carousel-photo">
+                <img src="photos/gbemi-06.jpg" alt="Gbemi memory 6">
+              </div>
+              <div class="carousel-caption">
+                <span>06</span>
+                <p>A little happiness</p>
+              </div>
+            </div>
+
+            <div class="carousel-card" data-photo="6">
+              <div class="carousel-photo">
+                <img src="photos/gbemi-07.jpg" alt="Gbemi memory 7">
+              </div>
+              <div class="carousel-caption">
+                <span>07</span>
+                <p>Just because it's you</p>
+              </div>
+            </div>
+
+          </div>
+
+          <button class="carousel-arrow carousel-next"
+            id="carouselNext" aria-label="Next photo">
+            ›
+          </button>
+
+        </div>
+
+        <div class="carousel-controls">
+          <span id="carouselIndicator">01 / 07</span>
+          <div class="carousel-dots" id="carouselDots">
+            <button class="carousel-dot active" data-slide="0" aria-label="Photo 1"></button>
+            <button class="carousel-dot" data-slide="1" aria-label="Photo 2"></button>
+            <button class="carousel-dot" data-slide="2" aria-label="Photo 3"></button>
+            <button class="carousel-dot" data-slide="3" aria-label="Photo 4"></button>
+            <button class="carousel-dot" data-slide="4" aria-label="Photo 5"></button>
+            <button class="carousel-dot" data-slide="5" aria-label="Photo 6"></button>
+            <button class="carousel-dot" data-slide="6" aria-label="Photo 7"></button>
+          </div>
+          <span class="carousel-hint">SWIPE TO EXPLORE</span>
+        </div>
+
+
+        <!-- 3D PHOTO BOOK -->
+
+        <div class="gallery-heading">
+          <span>02</span>
+          <h3>YOUR LITTLE PHOTO BOOK</h3>
+        </div>
+
+        <div class="photo-book" id="photoBook">
+
+          <div class="book-pages">
+
+            <div class="book-page active-page" data-page="0">
+              <span class="page-number">01</span>
+              <div class="page-photo-placeholder">♥</div>
+              <h4>Beautiful Moments</h4>
+              <p>Every picture tells a little story.</p>
+            </div>
+
+            <div class="book-page" data-page="1">
+              <span class="page-number">02</span>
+              <div class="page-photo-placeholder">✧</div>
+              <h4>Little Memories</h4>
+              <p>The moments worth remembering.</p>
+            </div>
+
+            <div class="book-page" data-page="2">
+              <span class="page-number">03</span>
+              <div class="page-photo-placeholder">♡</div>
+              <h4>Just Because</h4>
+              <p>Some memories simply make us smile.</p>
+            </div>
+
+          </div>
+
+          <div class="book-cover">
+
+            <div class="cover-ornament">✧</div>
+            <p class="cover-small">A COLLECTION FOR</p>
+            <h3>Gbemisola</h3>
+            <div class="cover-heart">♥</div>
+            <p class="cover-bottom">BEAUTIFUL MOMENTS · ALWAYS</p>
+
+            <button id="openBook" class="gold-button">
+              OPEN YOUR BOOK
+            </button>
+
+          </div>
+
+        </div>
+
+        <div class="book-controls">
+          <button id="previousPage" class="page-button" disabled>
+            ← PREVIOUS
+          </button>
+
+          <span id="pageIndicator">1 / 3</span>
+
+          <button id="nextPage" class="page-button">
+            NEXT →
+          </button>
+        </div>
+
+        <button id="letterButton" class="gold-button">
+          THERE'S SOMETHING I WROTE FOR YOU →
+        </button>
+
+      </div>
+    </section>
+
+
+    <!-- SCENE 5: LETTER -->
+    <section id="letter" class="screen scene-letter">
+
+      <div class="scene-content">
+
+        <p class="scene-eyebrow">CHAPTER FOUR · WORDS FROM ME</p>
+
+        <h2>A letter<br><em>for you.</em></h2>
+
+        <p class="scene-copy">
+          Some things are better written
+          than left unsaid.
+        </p>
+
+        <div class="envelope" id="envelope">
+          <div class="envelope-back"></div>
+          <div class="envelope-paper"></div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <div class="envelope-seal">♥</div>
+
+          <button id="openLetter" class="gold-button">
+            OPEN YOUR LETTER
+          </button>
+        </div>
+
+        <div id="letterText" class="letter-text hidden">
+
+          <div class="letter-top-decoration">✧</div>
+
+          <h2>Dear Gbemi,</h2>
+
+          <p>
+            Getting to know you has been an interesting
+            experience. We've had our good moments,
+            our misunderstandings and those times when
+            neither of us seems to understand what the
+            other is trying to say.
+          </p>
+
+          <p>
+            But beyond all that, I'm glad I got to know you.
+          </p>
+
+          <p>
+            I hope this year gives you beautiful memories,
+            good people, answered prayers and opportunities
+            you never imagined.
+          </p>
+
+          <p>
+            You deserve to be celebrated, and I'm happy
+            I get to celebrate you today.
+          </p>
+
+          <p>
+            With a little more affection than this letter
+            is willing to admit. ❤️
+          </p>
+
+          <div class="letter-signature">
+            With affection,
+            <span>Sammy</span>
+          </div>
+
+        </div>
+
+        <button id="nextButton" class="gold-button hidden">
+          ONE LAST SURPRISE →
+        </button>
+
+      </div>
+    </section>
+
+
+    <!-- SCENE 6: FINAL MOMENT -->
+    <section id="final" class="screen scene-final">
+
+      <div class="scene-content">
+
+        <p class="scene-eyebrow">THE LAST LITTLE MOMENT</p>
+
+        <div class="final-ornament">✧</div>
+        <div class="final-heart">♥</div>
+
+        <h2>Stay wonderfully<br><em>yourself.</em></h2>
+
+        <p class="scene-copy">
+          Never underestimate how much beauty
+          you bring into the little corners
+          of people's lives.
+        </p>
+
+        <div class="final-divider">
+          <span></span>
+          ♥
+          <span></span>
+        </div>
+
+        <p class="final-wish">
+          Happy Birthday once again,
+          Gbemisola.
+        </p>
+
+        <p class="final-signature">
+          With a little more affection. ❤️
+        </p>
+
+        <button id="restartButton" class="gold-button">
+          EXPERIENCE IT AGAIN ↻
+        </button>
+
+        <p class="final-footer">
+          MADE ESPECIALLY FOR YOU
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
